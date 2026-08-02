@@ -1307,7 +1307,7 @@ elif page=="👨‍💻 About":
         st.markdown("""
 # Abhishek Kumar
 
-### Data Analyst | Python Developer
+### Data Analyst | AI Engineer
 
 ### Skills
 
